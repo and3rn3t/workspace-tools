@@ -668,6 +668,22 @@
       },
       "protection": "standard",
       "renovate": "dependabot"
+    },
+    "swim-tracker": {
+      "group": "web",
+      "summary": "Private swim-times dashboard — club and high school times against USA Swimming and Iowa standards and championship cuts; behind Cloudflare Access — npm",
+      "featured": false,
+      "github": {
+        "description": "Private swim-times dashboard: club and high school times against USA Swimming and Iowa standards.",
+        "homepage": "",
+        "topics": [
+          "cloudflare-workers",
+          "react",
+          "swimming",
+          "typescript",
+          "vite"
+        ]
+      }
     }
   }
 }
