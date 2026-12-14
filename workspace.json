@@ -674,10 +674,12 @@
       "summary": "Private swim-times dashboard — club and high school times against USA Swimming and Iowa standards and championship cuts; behind Cloudflare Access — npm",
       "featured": false,
       "github": {
-        "description": "Private swim-times dashboard: club and high school times against USA Swimming and Iowa standards.",
-        "homepage": "",
+        "description": "Splits: a private swim-times dashboard. Club and high school times against USA Swimming standards and Iowa championship cuts. React + TypeScript + Vite on a Cloudflare Worker, behind Cloudflare Access.",
+        "homepage": "https://swim.andernet.dev",
         "topics": [
+          "cloudflare-d1",
           "cloudflare-workers",
+          "mcp-server",
           "react",
           "swimming",
           "typescript",
