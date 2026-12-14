@@ -108,5 +108,265 @@
     "ci_pass_rate_7d_active": 91,
     "pending_changes": 5,
     "active": 13
+  },
+  {
+    "date": "2026-11-08",
+    "consistency": 96,
+    "active_consistency": 97,
+    "active_presentation": 79,
+    "failing_workflows_active": 7,
+    "ci_pass_rate_7d_active": 92,
+    "pending_changes": 11,
+    "active": 14
+  },
+  {
+    "date": "2026-11-11",
+    "consistency": 97,
+    "active_consistency": 97,
+    "active_presentation": 78,
+    "failing_workflows_active": 8,
+    "ci_pass_rate_7d_active": 91,
+    "pending_changes": 15,
+    "active": 15
+  },
+  {
+    "date": "2026-11-12",
+    "consistency": 97,
+    "active_consistency": 97,
+    "active_presentation": 78,
+    "failing_workflows_active": 9,
+    "ci_pass_rate_7d_active": 92,
+    "pending_changes": 15,
+    "active": 15
+  },
+  {
+    "date": "2026-11-13",
+    "consistency": 97,
+    "active_consistency": 98,
+    "active_presentation": 78,
+    "failing_workflows_active": 7,
+    "ci_pass_rate_7d_active": 94,
+    "pending_changes": 16,
+    "active": 16
+  },
+  {
+    "date": "2026-11-14",
+    "consistency": 97,
+    "active_consistency": 98,
+    "active_presentation": 78,
+    "failing_workflows_active": 6,
+    "ci_pass_rate_7d_active": 94,
+    "pending_changes": 16,
+    "active": 16
+  },
+  {
+    "date": "2026-11-15",
+    "consistency": 97,
+    "active_consistency": 98,
+    "active_presentation": 78,
+    "failing_workflows_active": 8,
+    "ci_pass_rate_7d_active": 89,
+    "pending_changes": 16,
+    "active": 16
+  },
+  {
+    "date": "2026-11-16",
+    "consistency": 97,
+    "active_consistency": 98,
+    "active_presentation": 79,
+    "failing_workflows_active": 9,
+    "ci_pass_rate_7d_active": 94,
+    "pending_changes": 18,
+    "active": 16
+  },
+  {
+    "date": "2026-11-18",
+    "consistency": 97,
+    "active_consistency": 98,
+    "active_presentation": 77,
+    "failing_workflows_active": 9,
+    "ci_pass_rate_7d_active": 94,
+    "pending_changes": 18,
+    "active": 16
+  },
+  {
+    "date": "2026-11-19",
+    "consistency": 97,
+    "active_consistency": 98,
+    "active_presentation": 78,
+    "failing_workflows_active": 9,
+    "ci_pass_rate_7d_active": 93,
+    "pending_changes": 18,
+    "active": 16
+  },
+  {
+    "date": "2026-11-20",
+    "consistency": 97,
+    "active_consistency": 98,
+    "active_presentation": 79,
+    "failing_workflows_active": 6,
+    "ci_pass_rate_7d_active": 93,
+    "pending_changes": 18,
+    "active": 16
+  },
+  {
+    "date": "2026-11-21",
+    "consistency": 97,
+    "active_consistency": 98,
+    "active_presentation": 80,
+    "failing_workflows_active": 6,
+    "ci_pass_rate_7d_active": 92,
+    "pending_changes": 18,
+    "active": 16
+  },
+  {
+    "date": "2026-11-22",
+    "consistency": 97,
+    "active_consistency": 98,
+    "active_presentation": 80,
+    "failing_workflows_active": 6,
+    "ci_pass_rate_7d_active": 92,
+    "pending_changes": 18,
+    "active": 16
+  },
+  {
+    "date": "2026-11-23",
+    "consistency": 97,
+    "active_consistency": 98,
+    "active_presentation": 80,
+    "failing_workflows_active": 6,
+    "ci_pass_rate_7d_active": 90,
+    "pending_changes": 18,
+    "active": 16
+  },
+  {
+    "date": "2026-11-24",
+    "consistency": 97,
+    "active_consistency": 98,
+    "active_presentation": 79,
+    "failing_workflows_active": 9,
+    "ci_pass_rate_7d_active": 89,
+    "pending_changes": 18,
+    "active": 16
+  },
+  {
+    "date": "2026-11-25",
+    "consistency": 97,
+    "active_consistency": 98,
+    "active_presentation": 79,
+    "failing_workflows_active": 9,
+    "ci_pass_rate_7d_active": 88,
+    "pending_changes": 18,
+    "active": 16
+  },
+  {
+    "date": "2026-12-04",
+    "consistency": 97,
+    "active_consistency": 98,
+    "active_presentation": 78,
+    "failing_workflows_active": 6,
+    "ci_pass_rate_7d_active": 89,
+    "pending_changes": 18,
+    "active": 16
+  },
+  {
+    "date": "2026-12-05",
+    "consistency": 97,
+    "active_consistency": 98,
+    "active_presentation": 79,
+    "failing_workflows_active": 5,
+    "ci_pass_rate_7d_active": 92,
+    "pending_changes": 18,
+    "active": 16
+  },
+  {
+    "date": "2026-12-06",
+    "consistency": 97,
+    "active_consistency": 98,
+    "active_presentation": 79,
+    "failing_workflows_active": 6,
+    "ci_pass_rate_7d_active": 94,
+    "pending_changes": 18,
+    "active": 16
+  },
+  {
+    "date": "2026-12-07",
+    "consistency": 98,
+    "active_consistency": 98,
+    "active_presentation": 77,
+    "failing_workflows_active": 9,
+    "ci_pass_rate_7d_active": 97,
+    "pending_changes": 18,
+    "active": 22
+  },
+  {
+    "date": "2026-12-08",
+    "consistency": 98,
+    "active_consistency": 99,
+    "active_presentation": 77,
+    "failing_workflows_active": 8,
+    "ci_pass_rate_7d_active": 98,
+    "pending_changes": 18,
+    "active": 30
+  },
+  {
+    "date": "2026-12-09",
+    "consistency": 98,
+    "active_consistency": 99,
+    "active_presentation": 77,
+    "failing_workflows_active": 8,
+    "ci_pass_rate_7d_active": 98,
+    "pending_changes": 18,
+    "active": 30
+  },
+  {
+    "date": "2026-12-10",
+    "consistency": 98,
+    "active_consistency": 99,
+    "active_presentation": 77,
+    "failing_workflows_active": 9,
+    "ci_pass_rate_7d_active": 98,
+    "pending_changes": 18,
+    "active": 30
+  },
+  {
+    "date": "2026-12-11",
+    "consistency": 96,
+    "active_consistency": 97,
+    "active_presentation": 75,
+    "failing_workflows_active": 7,
+    "ci_pass_rate_7d_active": 98,
+    "pending_changes": 21,
+    "active": 31
+  },
+  {
+    "date": "2026-12-12",
+    "consistency": 96,
+    "active_consistency": 97,
+    "active_presentation": 75,
+    "failing_workflows_active": 6,
+    "ci_pass_rate_7d_active": 98,
+    "pending_changes": 21,
+    "active": 31
+  },
+  {
+    "date": "2026-12-13",
+    "consistency": 96,
+    "active_consistency": 97,
+    "active_presentation": 75,
+    "failing_workflows_active": 10,
+    "ci_pass_rate_7d_active": 98,
+    "pending_changes": 21,
+    "active": 31
+  },
+  {
+    "date": "2026-12-14",
+    "consistency": 97,
+    "active_consistency": 97,
+    "active_presentation": 76,
+    "failing_workflows_active": 9,
+    "ci_pass_rate_7d_active": 98,
+    "pending_changes": 18,
+    "active": 32
   }
 ]
