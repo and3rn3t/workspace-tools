@@ -3238,5 +3238,6525 @@
     "health": 64,
     "failing_workflows": 4,
     "open_prs_human": 2
+  },
+  {
+    "date": "2026-11-08",
+    "repo": "and3rn3t",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 56,
+    "health": 84,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-08",
+    "repo": "apple-music-dj",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 100,
+    "health": 99,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-08",
+    "repo": "apple-photos-cleaner",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-08",
+    "repo": "apple-shortcuts-doctor",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 94,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-08",
+    "repo": "birds",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 73,
+    "health": 78,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-08",
+    "repo": "dbt",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 79,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-08",
+    "repo": "eslint-config",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 87,
+    "health": 89,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-08",
+    "repo": "fastlane",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-08",
+    "repo": "guess",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 91,
+    "failing_workflows": 4,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-08",
+    "repo": "health",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 75,
+    "health": 83,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-08",
+    "repo": "homehub",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 94,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-08",
+    "repo": "jonah",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 86,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-08",
+    "repo": "minecraft",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-08",
+    "repo": "net-traffic",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 69,
+    "health": 84,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-08",
+    "repo": "Printer",
+    "tier": "dormant",
+    "consistency": 93,
+    "presentation": null,
+    "health": 88,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-08",
+    "repo": "r-data",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 82,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-08",
+    "repo": "remote",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 88,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-08",
+    "repo": "silas",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 92,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-08",
+    "repo": "test-project",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 69,
+    "health": 73,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-08",
+    "repo": "weather-app",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 65,
+    "failing_workflows": 4,
+    "open_prs_human": 2
+  },
+  {
+    "date": "2026-11-11",
+    "repo": "and3rn3t",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 56,
+    "health": 84,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-11",
+    "repo": "apple-music-dj",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 100,
+    "health": 99,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-11",
+    "repo": "apple-photos-cleaner",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-11",
+    "repo": "apple-shortcuts-doctor",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 94,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-11",
+    "repo": "birds",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 73,
+    "health": 80,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-11",
+    "repo": "dbt",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 79,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-11",
+    "repo": "eslint-config",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 87,
+    "health": 89,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-11",
+    "repo": "fastlane",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-11",
+    "repo": "guess",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 91,
+    "failing_workflows": 5,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-11",
+    "repo": "health",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 75,
+    "health": 83,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-11",
+    "repo": "homehub",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 88,
+    "health": 95,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-11",
+    "repo": "jonah",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 86,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-11",
+    "repo": "minecraft",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-11",
+    "repo": "net-traffic",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 69,
+    "health": 84,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-11",
+    "repo": "Printer",
+    "tier": "dormant",
+    "consistency": 93,
+    "presentation": null,
+    "health": 88,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-11",
+    "repo": "r-data",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 82,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-11",
+    "repo": "remote",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 88,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-11",
+    "repo": "silas",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 92,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-11",
+    "repo": "test-project",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 69,
+    "health": 73,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-11",
+    "repo": "weather-app",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 67,
+    "health": 78,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-12",
+    "repo": "and3rn3t",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 63,
+    "health": 87,
+    "failing_workflows": 1,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-12",
+    "repo": "apple-music-dj",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 100,
+    "health": 99,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-12",
+    "repo": "apple-photos-cleaner",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-12",
+    "repo": "apple-shortcuts-doctor",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 94,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-12",
+    "repo": "birds",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 73,
+    "health": 80,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-12",
+    "repo": "dbt",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 79,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-12",
+    "repo": "eslint-config",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 87,
+    "health": 89,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-12",
+    "repo": "fastlane",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-12",
+    "repo": "guess",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 90,
+    "failing_workflows": 5,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-12",
+    "repo": "health",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 75,
+    "health": 84,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-12",
+    "repo": "homehub",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 88,
+    "health": 95,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-12",
+    "repo": "jonah",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 86,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-12",
+    "repo": "minecraft",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-12",
+    "repo": "net-traffic",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 69,
+    "health": 84,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-12",
+    "repo": "Printer",
+    "tier": "dormant",
+    "consistency": 93,
+    "presentation": null,
+    "health": 88,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-12",
+    "repo": "r-data",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 82,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-12",
+    "repo": "remote",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 88,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-12",
+    "repo": "silas",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 92,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-12",
+    "repo": "test-project",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 69,
+    "health": 73,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-12",
+    "repo": "weather-app",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 67,
+    "health": 79,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-13",
+    "repo": "and3rn3t",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 69,
+    "health": 89,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-13",
+    "repo": "and3rn3t-ci-ignore",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 69,
+    "health": 89,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-13",
+    "repo": "apple-music-dj",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 100,
+    "health": 99,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-13",
+    "repo": "apple-photos-cleaner",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-13",
+    "repo": "apple-shortcuts-doctor",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 94,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-13",
+    "repo": "birds",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 73,
+    "health": 81,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-13",
+    "repo": "dbt",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 79,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-13",
+    "repo": "eslint-config",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 87,
+    "health": 89,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-13",
+    "repo": "fastlane",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-13",
+    "repo": "guess",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 90,
+    "failing_workflows": 4,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-13",
+    "repo": "health",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 75,
+    "health": 84,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-13",
+    "repo": "homehub",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 88,
+    "health": 95,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-13",
+    "repo": "jonah",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 86,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-13",
+    "repo": "minecraft",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-13",
+    "repo": "net-traffic",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 69,
+    "health": 84,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-13",
+    "repo": "Printer",
+    "tier": "dormant",
+    "consistency": 93,
+    "presentation": null,
+    "health": 88,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-13",
+    "repo": "r-data",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 82,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-13",
+    "repo": "remote",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 88,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-13",
+    "repo": "silas",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 92,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-13",
+    "repo": "test-project",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 69,
+    "health": 73,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-13",
+    "repo": "weather-app",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 67,
+    "health": 79,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-14",
+    "repo": "and3rn3t",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 69,
+    "health": 89,
+    "failing_workflows": 0,
+    "open_prs_human": 2
+  },
+  {
+    "date": "2026-11-14",
+    "repo": "and3rn3t-ci-ignore",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 69,
+    "health": 89,
+    "failing_workflows": 0,
+    "open_prs_human": 2
+  },
+  {
+    "date": "2026-11-14",
+    "repo": "apple-music-dj",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 100,
+    "health": 99,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-14",
+    "repo": "apple-photos-cleaner",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-14",
+    "repo": "apple-shortcuts-doctor",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 94,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-14",
+    "repo": "birds",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 73,
+    "health": 81,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-14",
+    "repo": "dbt",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 79,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-14",
+    "repo": "eslint-config",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 87,
+    "health": 89,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-14",
+    "repo": "fastlane",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-14",
+    "repo": "guess",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 90,
+    "failing_workflows": 3,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-14",
+    "repo": "health",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 75,
+    "health": 84,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-14",
+    "repo": "homehub",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 88,
+    "health": 95,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-14",
+    "repo": "jonah",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 86,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-14",
+    "repo": "minecraft",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-14",
+    "repo": "net-traffic",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 69,
+    "health": 84,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-14",
+    "repo": "Printer",
+    "tier": "dormant",
+    "consistency": 93,
+    "presentation": null,
+    "health": 88,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-14",
+    "repo": "r-data",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 82,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-14",
+    "repo": "remote",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 88,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-14",
+    "repo": "silas",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 92,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-14",
+    "repo": "test-project",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 69,
+    "health": 73,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-14",
+    "repo": "weather-app",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 67,
+    "health": 79,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-15",
+    "repo": "and3rn3t",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 69,
+    "health": 85,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-15",
+    "repo": "and3rn3t-ci-ignore",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 69,
+    "health": 85,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-15",
+    "repo": "apple-music-dj",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 100,
+    "health": 99,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-15",
+    "repo": "apple-photos-cleaner",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-15",
+    "repo": "apple-shortcuts-doctor",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 93,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-15",
+    "repo": "birds",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 73,
+    "health": 81,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-15",
+    "repo": "dbt",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 79,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-15",
+    "repo": "eslint-config",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 87,
+    "health": 89,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-15",
+    "repo": "fastlane",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-15",
+    "repo": "guess",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 90,
+    "failing_workflows": 5,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-15",
+    "repo": "health",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 75,
+    "health": 84,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-15",
+    "repo": "homehub",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 88,
+    "health": 95,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-15",
+    "repo": "jonah",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 86,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-15",
+    "repo": "minecraft",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-15",
+    "repo": "net-traffic",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 69,
+    "health": 84,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-15",
+    "repo": "Printer",
+    "tier": "dormant",
+    "consistency": 93,
+    "presentation": null,
+    "health": 88,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-15",
+    "repo": "r-data",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 82,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-15",
+    "repo": "remote",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 88,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-15",
+    "repo": "silas",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 92,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-15",
+    "repo": "test-project",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 69,
+    "health": 73,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-15",
+    "repo": "weather-app",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 67,
+    "health": 79,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-16",
+    "repo": "and3rn3t",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 69,
+    "health": 89,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-16",
+    "repo": "and3rn3t-lab",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 69,
+    "health": 89,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-16",
+    "repo": "apple-music-dj",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 100,
+    "health": 99,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-16",
+    "repo": "apple-photos-cleaner",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-16",
+    "repo": "apple-shortcuts-doctor",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 94,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-16",
+    "repo": "birds",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 73,
+    "health": 82,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-16",
+    "repo": "dbt",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 79,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-16",
+    "repo": "eslint-config",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 87,
+    "health": 89,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-16",
+    "repo": "fastlane",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-16",
+    "repo": "guess",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 90,
+    "failing_workflows": 5,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-16",
+    "repo": "health",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 81,
+    "health": 86,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-16",
+    "repo": "homehub",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 94,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-16",
+    "repo": "jonah",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 86,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-16",
+    "repo": "minecraft",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-16",
+    "repo": "net-traffic",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 69,
+    "health": 84,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-16",
+    "repo": "Printer",
+    "tier": "dormant",
+    "consistency": 93,
+    "presentation": null,
+    "health": 88,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-16",
+    "repo": "r-data",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 82,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-16",
+    "repo": "remote",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 88,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-16",
+    "repo": "silas",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 92,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-16",
+    "repo": "test-project",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 69,
+    "health": 73,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-16",
+    "repo": "weather-app",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 67,
+    "health": 80,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-18",
+    "repo": "and3rn3t",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 63,
+    "health": 87,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-18",
+    "repo": "and3rn3t-lab",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 63,
+    "health": 87,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-18",
+    "repo": "apple-music-dj",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 100,
+    "health": 99,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-18",
+    "repo": "apple-photos-cleaner",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-18",
+    "repo": "apple-shortcuts-doctor",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 95,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-18",
+    "repo": "birds",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 73,
+    "health": 82,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-18",
+    "repo": "dbt",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 79,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-18",
+    "repo": "eslint-config",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 80,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-18",
+    "repo": "fastlane",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-18",
+    "repo": "guess",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 90,
+    "failing_workflows": 5,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-18",
+    "repo": "health",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 81,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-18",
+    "repo": "homehub",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 88,
+    "health": 95,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-18",
+    "repo": "jonah",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 86,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-18",
+    "repo": "minecraft",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-18",
+    "repo": "net-traffic",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 69,
+    "health": 84,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-18",
+    "repo": "Printer",
+    "tier": "dormant",
+    "consistency": 93,
+    "presentation": null,
+    "health": 88,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-18",
+    "repo": "r-data",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 82,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-18",
+    "repo": "remote",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 88,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-18",
+    "repo": "silas",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 92,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-18",
+    "repo": "test-project",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 69,
+    "health": 73,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-18",
+    "repo": "weather-app",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 67,
+    "health": 80,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-19",
+    "repo": "and3rn3t",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 69,
+    "health": 89,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-19",
+    "repo": "and3rn3t-p16",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 69,
+    "health": 89,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-19",
+    "repo": "apple-music-dj",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 100,
+    "health": 99,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-19",
+    "repo": "apple-photos-cleaner",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-19",
+    "repo": "apple-shortcuts-doctor",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 95,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-19",
+    "repo": "birds",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 73,
+    "health": 82,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-19",
+    "repo": "dbt",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 79,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-19",
+    "repo": "eslint-config",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 80,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-19",
+    "repo": "fastlane",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-19",
+    "repo": "guess",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 89,
+    "failing_workflows": 5,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-19",
+    "repo": "health",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 81,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-19",
+    "repo": "homehub",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 88,
+    "health": 96,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-19",
+    "repo": "jonah",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 86,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-19",
+    "repo": "minecraft",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-19",
+    "repo": "net-traffic",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 69,
+    "health": 84,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-19",
+    "repo": "Printer",
+    "tier": "dormant",
+    "consistency": 93,
+    "presentation": null,
+    "health": 88,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-19",
+    "repo": "r-data",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 82,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-19",
+    "repo": "remote",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 88,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-19",
+    "repo": "silas",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 92,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-19",
+    "repo": "test-project",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 69,
+    "health": 73,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-19",
+    "repo": "weather-app",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 67,
+    "health": 81,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-20",
+    "repo": "and3rn3t",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-20",
+    "repo": "and3rn3t-p16",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-20",
+    "repo": "apple-music-dj",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 100,
+    "health": 99,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-20",
+    "repo": "apple-photos-cleaner",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-20",
+    "repo": "apple-shortcuts-doctor",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 95,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-20",
+    "repo": "birds",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 73,
+    "health": 83,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-20",
+    "repo": "dbt",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 79,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-20",
+    "repo": "eslint-config",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 80,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-20",
+    "repo": "fastlane",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-20",
+    "repo": "guess",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 89,
+    "failing_workflows": 4,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-20",
+    "repo": "health",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 81,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-20",
+    "repo": "homehub",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 94,
+    "health": 98,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-20",
+    "repo": "jonah",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 86,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-20",
+    "repo": "minecraft",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-20",
+    "repo": "net-traffic",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 69,
+    "health": 84,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-20",
+    "repo": "Printer",
+    "tier": "dormant",
+    "consistency": 93,
+    "presentation": null,
+    "health": 88,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-20",
+    "repo": "r-data",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 82,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-20",
+    "repo": "remote",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 88,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-20",
+    "repo": "silas",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 92,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-20",
+    "repo": "test-project",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 69,
+    "health": 73,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-20",
+    "repo": "weather-app",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 67,
+    "health": 81,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-21",
+    "repo": "and3rn3t",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-21",
+    "repo": "and3rn3t-p16",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-21",
+    "repo": "apple-music-dj",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 100,
+    "health": 99,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-21",
+    "repo": "apple-photos-cleaner",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-21",
+    "repo": "apple-shortcuts-doctor",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 95,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-21",
+    "repo": "birds",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 73,
+    "health": 83,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-21",
+    "repo": "dbt",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 83,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-21",
+    "repo": "eslint-config",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 87,
+    "health": 93,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-21",
+    "repo": "fastlane",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-21",
+    "repo": "guess",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 89,
+    "failing_workflows": 4,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-21",
+    "repo": "health",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 81,
+    "health": 88,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-21",
+    "repo": "homehub",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 94,
+    "health": 98,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-21",
+    "repo": "jonah",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 85,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-21",
+    "repo": "minecraft",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-21",
+    "repo": "net-traffic",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 69,
+    "health": 82,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-21",
+    "repo": "Printer",
+    "tier": "dormant",
+    "consistency": 93,
+    "presentation": null,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-21",
+    "repo": "r-data",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 84,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-21",
+    "repo": "remote",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 93,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-21",
+    "repo": "silas",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 93,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-21",
+    "repo": "test-project",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 69,
+    "health": 76,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-21",
+    "repo": "weather-app",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 67,
+    "health": 81,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-22",
+    "repo": "and3rn3t",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-22",
+    "repo": "and3rn3t-p16",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-22",
+    "repo": "apple-music-dj",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 100,
+    "health": 99,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-22",
+    "repo": "apple-photos-cleaner",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-22",
+    "repo": "apple-shortcuts-doctor",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 95,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-22",
+    "repo": "birds",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 73,
+    "health": 83,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-22",
+    "repo": "dbt",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 83,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-22",
+    "repo": "eslint-config",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 87,
+    "health": 93,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-22",
+    "repo": "fastlane",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-22",
+    "repo": "guess",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 89,
+    "failing_workflows": 4,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-22",
+    "repo": "health",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 81,
+    "health": 88,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-22",
+    "repo": "homehub",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 94,
+    "health": 98,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-22",
+    "repo": "jonah",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 85,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-22",
+    "repo": "minecraft",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-22",
+    "repo": "net-traffic",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 69,
+    "health": 82,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-22",
+    "repo": "Printer",
+    "tier": "dormant",
+    "consistency": 93,
+    "presentation": null,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-22",
+    "repo": "r-data",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 84,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-22",
+    "repo": "remote",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 93,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-22",
+    "repo": "silas",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 93,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-22",
+    "repo": "test-project",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 69,
+    "health": 76,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-22",
+    "repo": "weather-app",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 67,
+    "health": 82,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-23",
+    "repo": "and3rn3t",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-23",
+    "repo": "and3rn3t-p16",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-23",
+    "repo": "apple-music-dj",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 100,
+    "health": 99,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-23",
+    "repo": "apple-photos-cleaner",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-23",
+    "repo": "apple-shortcuts-doctor",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 95,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-23",
+    "repo": "birds",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 73,
+    "health": 83,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-23",
+    "repo": "dbt",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 83,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-23",
+    "repo": "eslint-config",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 87,
+    "health": 93,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-23",
+    "repo": "fastlane",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-23",
+    "repo": "guess",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 88,
+    "failing_workflows": 4,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-23",
+    "repo": "health",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 81,
+    "health": 88,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-23",
+    "repo": "homehub",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 94,
+    "health": 98,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-23",
+    "repo": "jonah",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 85,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-23",
+    "repo": "minecraft",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-23",
+    "repo": "net-traffic",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 69,
+    "health": 81,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-23",
+    "repo": "Printer",
+    "tier": "dormant",
+    "consistency": 93,
+    "presentation": null,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-23",
+    "repo": "r-data",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 84,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-23",
+    "repo": "remote",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 93,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-23",
+    "repo": "silas",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 93,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-23",
+    "repo": "test-project",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 69,
+    "health": 76,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-23",
+    "repo": "weather-app",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 67,
+    "health": 82,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-24",
+    "repo": "and3rn3t",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 69,
+    "health": 89,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-24",
+    "repo": "and3rn3t-p16",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 69,
+    "health": 89,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-24",
+    "repo": "apple-music-dj",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 100,
+    "health": 99,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-24",
+    "repo": "apple-photos-cleaner",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-24",
+    "repo": "apple-shortcuts-doctor",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 95,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-24",
+    "repo": "birds",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 73,
+    "health": 83,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-24",
+    "repo": "dbt",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 83,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-24",
+    "repo": "eslint-config",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 87,
+    "health": 93,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-24",
+    "repo": "fastlane",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-24",
+    "repo": "guess",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 88,
+    "failing_workflows": 5,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-24",
+    "repo": "health",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 81,
+    "health": 88,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-24",
+    "repo": "homehub",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 94,
+    "health": 98,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-24",
+    "repo": "jonah",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 85,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-24",
+    "repo": "minecraft",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-24",
+    "repo": "net-traffic",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 69,
+    "health": 81,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-24",
+    "repo": "Printer",
+    "tier": "dormant",
+    "consistency": 93,
+    "presentation": null,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-24",
+    "repo": "r-data",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 84,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-24",
+    "repo": "remote",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 93,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-24",
+    "repo": "silas",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 93,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-24",
+    "repo": "test-project",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 69,
+    "health": 76,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-24",
+    "repo": "weather-app",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 67,
+    "health": 82,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-25",
+    "repo": "and3rn3t",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 69,
+    "health": 89,
+    "failing_workflows": 1,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-25",
+    "repo": "and3rn3t-p16",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 69,
+    "health": 89,
+    "failing_workflows": 1,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-25",
+    "repo": "apple-music-dj",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 100,
+    "health": 99,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-25",
+    "repo": "apple-photos-cleaner",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-25",
+    "repo": "apple-shortcuts-doctor",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 95,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-25",
+    "repo": "birds",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 73,
+    "health": 83,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-25",
+    "repo": "dbt",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 83,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-25",
+    "repo": "eslint-config",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 87,
+    "health": 93,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-25",
+    "repo": "fastlane",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-25",
+    "repo": "guess",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 88,
+    "failing_workflows": 5,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-25",
+    "repo": "health",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 81,
+    "health": 88,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-25",
+    "repo": "homehub",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 94,
+    "health": 98,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-25",
+    "repo": "jonah",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 85,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-25",
+    "repo": "minecraft",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-25",
+    "repo": "net-traffic",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 69,
+    "health": 81,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-25",
+    "repo": "Printer",
+    "tier": "dormant",
+    "consistency": 93,
+    "presentation": null,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-25",
+    "repo": "r-data",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 84,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-25",
+    "repo": "remote",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 93,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-25",
+    "repo": "silas",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 93,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-11-25",
+    "repo": "test-project",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 69,
+    "health": 76,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-11-25",
+    "repo": "weather-app",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 67,
+    "health": 83,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-04",
+    "repo": "and3rn3t",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 69,
+    "health": 89,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-04",
+    "repo": "and3rn3t-p16",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 69,
+    "health": 89,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-04",
+    "repo": "apple-music-dj",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 100,
+    "health": 99,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-04",
+    "repo": "apple-photos-cleaner",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-04",
+    "repo": "apple-shortcuts-doctor",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 95,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-04",
+    "repo": "birds",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 73,
+    "health": 85,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-04",
+    "repo": "dbt",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 83,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-04",
+    "repo": "eslint-config",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 87,
+    "health": 94,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-04",
+    "repo": "fastlane",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-04",
+    "repo": "guess",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 86,
+    "failing_workflows": 4,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-04",
+    "repo": "health",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 81,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-04",
+    "repo": "homehub",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 88,
+    "health": 96,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-04",
+    "repo": "jonah",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-04",
+    "repo": "minecraft",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-04",
+    "repo": "net-traffic",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 69,
+    "health": 77,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-04",
+    "repo": "Printer",
+    "tier": "dormant",
+    "consistency": 93,
+    "presentation": null,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-04",
+    "repo": "r-data",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 84,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-04",
+    "repo": "remote",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 93,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-04",
+    "repo": "silas",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 93,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-04",
+    "repo": "test-project",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 69,
+    "health": 76,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-04",
+    "repo": "weather-app",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 67,
+    "health": 85,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-05",
+    "repo": "and3rn3t",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 2
+  },
+  {
+    "date": "2026-12-05",
+    "repo": "and3rn3t-p16",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 2
+  },
+  {
+    "date": "2026-12-05",
+    "repo": "apple-music-dj",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 100,
+    "health": 100,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-05",
+    "repo": "apple-photos-cleaner",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-05",
+    "repo": "apple-shortcuts-doctor",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 95,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-05",
+    "repo": "birds",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 73,
+    "health": 85,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-05",
+    "repo": "dbt",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 83,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-05",
+    "repo": "eslint-config",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 80,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-05",
+    "repo": "fastlane",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-05",
+    "repo": "guess",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 86,
+    "failing_workflows": 3,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-05",
+    "repo": "health",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 81,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-05",
+    "repo": "homehub",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 88,
+    "health": 96,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-05",
+    "repo": "jonah",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-05",
+    "repo": "minecraft",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-05",
+    "repo": "net-traffic",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 69,
+    "health": 77,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-05",
+    "repo": "Printer",
+    "tier": "dormant",
+    "consistency": 93,
+    "presentation": null,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-05",
+    "repo": "r-data",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 84,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-05",
+    "repo": "remote",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 93,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-05",
+    "repo": "silas",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 93,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-05",
+    "repo": "test-project",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 69,
+    "health": 80,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-05",
+    "repo": "weather-app",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 67,
+    "health": 86,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-06",
+    "repo": "and3rn3t",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-06",
+    "repo": "and3rn3t-docs",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-06",
+    "repo": "apple-music-dj",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 100,
+    "health": 100,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-06",
+    "repo": "apple-photos-cleaner",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-06",
+    "repo": "apple-shortcuts-doctor",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 95,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-06",
+    "repo": "birds",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 73,
+    "health": 85,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-06",
+    "repo": "dbt",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-06",
+    "repo": "eslint-config",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 80,
+    "health": 92,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-06",
+    "repo": "fastlane",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-06",
+    "repo": "guess",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 86,
+    "failing_workflows": 4,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-06",
+    "repo": "health",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 81,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-06",
+    "repo": "homehub",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 88,
+    "health": 96,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-06",
+    "repo": "jonah",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-06",
+    "repo": "minecraft",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-06",
+    "repo": "net-traffic",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 69,
+    "health": 75,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-06",
+    "repo": "Printer",
+    "tier": "dormant",
+    "consistency": 93,
+    "presentation": null,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-06",
+    "repo": "r-data",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 88,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-06",
+    "repo": "remote",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 98,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-06",
+    "repo": "silas",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 94,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-06",
+    "repo": "test-project",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 69,
+    "health": 85,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-06",
+    "repo": "weather-app",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 67,
+    "health": 86,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-07",
+    "repo": "and3rn3t",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-07",
+    "repo": "and3rn3t-ci",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-07",
+    "repo": "and3rn3t-csp",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-07",
+    "repo": "and3rn3t-docs",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-07",
+    "repo": "and3rn3t-e2e",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-07",
+    "repo": "and3rn3t-history",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-07",
+    "repo": "and3rn3t-pin",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-07",
+    "repo": "and3rn3t-preview",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-07",
+    "repo": "apple-music-dj",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 100,
+    "health": 100,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-07",
+    "repo": "apple-photos-cleaner",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-07",
+    "repo": "apple-shortcuts-doctor",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 95,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-07",
+    "repo": "birds",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 73,
+    "health": 85,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-07",
+    "repo": "dbt",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-07",
+    "repo": "eslint-config",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 80,
+    "health": 92,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-07",
+    "repo": "fastlane",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-07",
+    "repo": "guess",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 86,
+    "failing_workflows": 5,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-07",
+    "repo": "health",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 75,
+    "health": 89,
+    "failing_workflows": 2,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-07",
+    "repo": "homehub",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 88,
+    "health": 96,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-07",
+    "repo": "jonah",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-07",
+    "repo": "minecraft",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-07",
+    "repo": "net-traffic",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 69,
+    "health": 75,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-07",
+    "repo": "Printer",
+    "tier": "dormant",
+    "consistency": 93,
+    "presentation": null,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-07",
+    "repo": "r-data",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 88,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-07",
+    "repo": "remote",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 98,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-07",
+    "repo": "silas",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 94,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-07",
+    "repo": "test-project",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 69,
+    "health": 85,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-07",
+    "repo": "weather-app",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 67,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-08",
+    "repo": "and3rn3t",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-08",
+    "repo": "and3rn3t-404",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-08",
+    "repo": "and3rn3t-404b",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-08",
+    "repo": "and3rn3t-537",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-08",
+    "repo": "and3rn3t-538",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-08",
+    "repo": "and3rn3t-539",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-08",
+    "repo": "and3rn3t-541",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-08",
+    "repo": "and3rn3t-ci",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-08",
+    "repo": "and3rn3t-csp",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-08",
+    "repo": "and3rn3t-docs",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-08",
+    "repo": "and3rn3t-e2e",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-08",
+    "repo": "and3rn3t-gzip",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-08",
+    "repo": "and3rn3t-history",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-08",
+    "repo": "and3rn3t-pin",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-08",
+    "repo": "and3rn3t-preview",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-08",
+    "repo": "and3rn3t-vitals",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-08",
+    "repo": "apple-music-dj",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 100,
+    "health": 100,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-08",
+    "repo": "apple-photos-cleaner",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-08",
+    "repo": "apple-shortcuts-doctor",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 95,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-08",
+    "repo": "birds",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 73,
+    "health": 90,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-08",
+    "repo": "dbt",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 94,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-08",
+    "repo": "eslint-config",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 80,
+    "health": 92,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-08",
+    "repo": "fastlane",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-08",
+    "repo": "guess",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 86,
+    "failing_workflows": 4,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-08",
+    "repo": "health",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 75,
+    "health": 90,
+    "failing_workflows": 2,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-08",
+    "repo": "homehub",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 88,
+    "health": 96,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-08",
+    "repo": "jonah",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-08",
+    "repo": "minecraft",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-08",
+    "repo": "net-traffic",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 69,
+    "health": 73,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-08",
+    "repo": "Printer",
+    "tier": "dormant",
+    "consistency": 93,
+    "presentation": null,
+    "health": 93,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-08",
+    "repo": "r-data",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 96,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-08",
+    "repo": "remote",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 96,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-08",
+    "repo": "silas",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 97,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-08",
+    "repo": "test-project",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 69,
+    "health": 88,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-08",
+    "repo": "weather-app",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 67,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-09",
+    "repo": "and3rn3t",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-09",
+    "repo": "and3rn3t-404",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-09",
+    "repo": "and3rn3t-404b",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-09",
+    "repo": "and3rn3t-537",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-09",
+    "repo": "and3rn3t-538",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-09",
+    "repo": "and3rn3t-539",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-09",
+    "repo": "and3rn3t-541",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-09",
+    "repo": "and3rn3t-ci",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-09",
+    "repo": "and3rn3t-csp",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-09",
+    "repo": "and3rn3t-docs",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-09",
+    "repo": "and3rn3t-e2e",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-09",
+    "repo": "and3rn3t-gzip",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-09",
+    "repo": "and3rn3t-history",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-09",
+    "repo": "and3rn3t-pin",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-09",
+    "repo": "and3rn3t-preview",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-09",
+    "repo": "and3rn3t-vitals",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-09",
+    "repo": "apple-music-dj",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 100,
+    "health": 100,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-09",
+    "repo": "apple-photos-cleaner",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-09",
+    "repo": "apple-shortcuts-doctor",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 95,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-09",
+    "repo": "birds",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 73,
+    "health": 90,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-09",
+    "repo": "dbt",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 94,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-09",
+    "repo": "eslint-config",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 80,
+    "health": 92,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-09",
+    "repo": "fastlane",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-09",
+    "repo": "guess",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 86,
+    "failing_workflows": 4,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-09",
+    "repo": "health",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 75,
+    "health": 89,
+    "failing_workflows": 2,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-09",
+    "repo": "homehub",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 88,
+    "health": 96,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-09",
+    "repo": "jonah",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-09",
+    "repo": "minecraft",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-09",
+    "repo": "net-traffic",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 69,
+    "health": 73,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-09",
+    "repo": "Printer",
+    "tier": "dormant",
+    "consistency": 93,
+    "presentation": null,
+    "health": 93,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-09",
+    "repo": "r-data",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 96,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-09",
+    "repo": "remote",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 96,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-09",
+    "repo": "silas",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 97,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-09",
+    "repo": "test-project",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 69,
+    "health": 88,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-09",
+    "repo": "weather-app",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 67,
+    "health": 88,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-10",
+    "repo": "and3rn3t",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-10",
+    "repo": "and3rn3t-404",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-10",
+    "repo": "and3rn3t-404b",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-10",
+    "repo": "and3rn3t-537",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-10",
+    "repo": "and3rn3t-538",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-10",
+    "repo": "and3rn3t-539",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-10",
+    "repo": "and3rn3t-541",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-10",
+    "repo": "and3rn3t-ci",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-10",
+    "repo": "and3rn3t-csp",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-10",
+    "repo": "and3rn3t-docs",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-10",
+    "repo": "and3rn3t-e2e",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-10",
+    "repo": "and3rn3t-gzip",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-10",
+    "repo": "and3rn3t-history",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-10",
+    "repo": "and3rn3t-pin",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-10",
+    "repo": "and3rn3t-preview",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-10",
+    "repo": "and3rn3t-vitals",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-10",
+    "repo": "apple-music-dj",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 100,
+    "health": 100,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-10",
+    "repo": "apple-photos-cleaner",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-10",
+    "repo": "apple-shortcuts-doctor",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 95,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-10",
+    "repo": "birds",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 73,
+    "health": 90,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-10",
+    "repo": "dbt",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 94,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-10",
+    "repo": "eslint-config",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 80,
+    "health": 92,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-10",
+    "repo": "fastlane",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-10",
+    "repo": "guess",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 86,
+    "failing_workflows": 5,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-10",
+    "repo": "health",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 75,
+    "health": 88,
+    "failing_workflows": 2,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-10",
+    "repo": "homehub",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 88,
+    "health": 96,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-10",
+    "repo": "jonah",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-10",
+    "repo": "minecraft",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-10",
+    "repo": "net-traffic",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 69,
+    "health": 73,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-10",
+    "repo": "Printer",
+    "tier": "dormant",
+    "consistency": 93,
+    "presentation": null,
+    "health": 93,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-10",
+    "repo": "r-data",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 96,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-10",
+    "repo": "remote",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 96,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-10",
+    "repo": "silas",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 97,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-10",
+    "repo": "test-project",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 69,
+    "health": 88,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-10",
+    "repo": "weather-app",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 67,
+    "health": 88,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-11",
+    "repo": "and3rn3t",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-11",
+    "repo": "and3rn3t-404",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-11",
+    "repo": "and3rn3t-404b",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-11",
+    "repo": "and3rn3t-537",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-11",
+    "repo": "and3rn3t-538",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-11",
+    "repo": "and3rn3t-539",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-11",
+    "repo": "and3rn3t-541",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-11",
+    "repo": "and3rn3t-ci",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-11",
+    "repo": "and3rn3t-csp",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-11",
+    "repo": "and3rn3t-docs",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-11",
+    "repo": "and3rn3t-e2e",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-11",
+    "repo": "and3rn3t-gzip",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-11",
+    "repo": "and3rn3t-history",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-11",
+    "repo": "and3rn3t-pin",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-11",
+    "repo": "and3rn3t-preview",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-11",
+    "repo": "and3rn3t-vitals",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-11",
+    "repo": "apple-music-dj",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 100,
+    "health": 100,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-11",
+    "repo": "apple-photos-cleaner",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-11",
+    "repo": "apple-shortcuts-doctor",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 95,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-11",
+    "repo": "birds",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 73,
+    "health": 90,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-11",
+    "repo": "dbt",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 94,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-11",
+    "repo": "eslint-config",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 80,
+    "health": 92,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-11",
+    "repo": "fastlane",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-11",
+    "repo": "guess",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 86,
+    "failing_workflows": 3,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-11",
+    "repo": "health",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 75,
+    "health": 88,
+    "failing_workflows": 2,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-11",
+    "repo": "homehub",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 88,
+    "health": 96,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-11",
+    "repo": "jonah",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-11",
+    "repo": "minecraft",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-11",
+    "repo": "net-traffic",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 69,
+    "health": 73,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-11",
+    "repo": "Printer",
+    "tier": "dormant",
+    "consistency": 93,
+    "presentation": null,
+    "health": 93,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-11",
+    "repo": "r-data",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 96,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-11",
+    "repo": "remote",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 96,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-11",
+    "repo": "silas",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 97,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-11",
+    "repo": "swim-tracker",
+    "tier": "active",
+    "consistency": 29,
+    "presentation": 31,
+    "health": 53,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-11",
+    "repo": "test-project",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 69,
+    "health": 88,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-11",
+    "repo": "weather-app",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 67,
+    "health": 88,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-12",
+    "repo": "and3rn3t",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-12",
+    "repo": "and3rn3t-404",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-12",
+    "repo": "and3rn3t-404b",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-12",
+    "repo": "and3rn3t-537",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-12",
+    "repo": "and3rn3t-538",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-12",
+    "repo": "and3rn3t-539",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-12",
+    "repo": "and3rn3t-541",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-12",
+    "repo": "and3rn3t-ci",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-12",
+    "repo": "and3rn3t-csp",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-12",
+    "repo": "and3rn3t-docs",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-12",
+    "repo": "and3rn3t-e2e",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-12",
+    "repo": "and3rn3t-gzip",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-12",
+    "repo": "and3rn3t-history",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-12",
+    "repo": "and3rn3t-pin",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-12",
+    "repo": "and3rn3t-preview",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-12",
+    "repo": "and3rn3t-vitals",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-12",
+    "repo": "apple-music-dj",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 100,
+    "health": 100,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-12",
+    "repo": "apple-photos-cleaner",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-12",
+    "repo": "apple-shortcuts-doctor",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 95,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-12",
+    "repo": "birds",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 73,
+    "health": 90,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-12",
+    "repo": "dbt",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-12",
+    "repo": "eslint-config",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 80,
+    "health": 92,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-12",
+    "repo": "fastlane",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-12",
+    "repo": "guess",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 86,
+    "failing_workflows": 2,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-12",
+    "repo": "health",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 75,
+    "health": 88,
+    "failing_workflows": 2,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-12",
+    "repo": "homehub",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 88,
+    "health": 96,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-12",
+    "repo": "jonah",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-12",
+    "repo": "minecraft",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-12",
+    "repo": "net-traffic",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 69,
+    "health": 73,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-12",
+    "repo": "Printer",
+    "tier": "dormant",
+    "consistency": 93,
+    "presentation": null,
+    "health": 93,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-12",
+    "repo": "r-data",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 96,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-12",
+    "repo": "remote",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 96,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-12",
+    "repo": "silas",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 97,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-12",
+    "repo": "swim-tracker",
+    "tier": "active",
+    "consistency": 35,
+    "presentation": 31,
+    "health": 55,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-12",
+    "repo": "test-project",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 69,
+    "health": 88,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-12",
+    "repo": "weather-app",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 67,
+    "health": 88,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-13",
+    "repo": "and3rn3t",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-13",
+    "repo": "and3rn3t-404",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-13",
+    "repo": "and3rn3t-404b",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-13",
+    "repo": "and3rn3t-537",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-13",
+    "repo": "and3rn3t-538",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-13",
+    "repo": "and3rn3t-539",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-13",
+    "repo": "and3rn3t-541",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-13",
+    "repo": "and3rn3t-ci",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-13",
+    "repo": "and3rn3t-csp",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-13",
+    "repo": "and3rn3t-docs",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-13",
+    "repo": "and3rn3t-e2e",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-13",
+    "repo": "and3rn3t-gzip",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-13",
+    "repo": "and3rn3t-history",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-13",
+    "repo": "and3rn3t-pin",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-13",
+    "repo": "and3rn3t-preview",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-13",
+    "repo": "and3rn3t-vitals",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-13",
+    "repo": "apple-music-dj",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 100,
+    "health": 100,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-13",
+    "repo": "apple-photos-cleaner",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-13",
+    "repo": "apple-shortcuts-doctor",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 95,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-13",
+    "repo": "birds",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 73,
+    "health": 90,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-13",
+    "repo": "dbt",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-13",
+    "repo": "eslint-config",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 80,
+    "health": 92,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-13",
+    "repo": "fastlane",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-13",
+    "repo": "guess",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 86,
+    "failing_workflows": 5,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-13",
+    "repo": "health",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 75,
+    "health": 87,
+    "failing_workflows": 2,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-13",
+    "repo": "homehub",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 88,
+    "health": 96,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-13",
+    "repo": "jonah",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-13",
+    "repo": "minecraft",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-13",
+    "repo": "net-traffic",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 69,
+    "health": 73,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-13",
+    "repo": "Printer",
+    "tier": "dormant",
+    "consistency": 93,
+    "presentation": null,
+    "health": 93,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-13",
+    "repo": "r-data",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 96,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-13",
+    "repo": "remote",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 96,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-13",
+    "repo": "silas",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 97,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-13",
+    "repo": "swim-tracker",
+    "tier": "active",
+    "consistency": 35,
+    "presentation": 25,
+    "health": 53,
+    "failing_workflows": 1,
+    "open_prs_human": 2
+  },
+  {
+    "date": "2026-12-13",
+    "repo": "test-project",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 69,
+    "health": 88,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-13",
+    "repo": "weather-app",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 67,
+    "health": 88,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-14",
+    "repo": "and3rn3t",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-14",
+    "repo": "and3rn3t-404",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-14",
+    "repo": "and3rn3t-404b",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-14",
+    "repo": "and3rn3t-537",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-14",
+    "repo": "and3rn3t-538",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-14",
+    "repo": "and3rn3t-539",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-14",
+    "repo": "and3rn3t-541",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-14",
+    "repo": "and3rn3t-ci",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-14",
+    "repo": "and3rn3t-consulting",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-14",
+    "repo": "and3rn3t-csp",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-14",
+    "repo": "and3rn3t-docs",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-14",
+    "repo": "and3rn3t-e2e",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-14",
+    "repo": "and3rn3t-gzip",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-14",
+    "repo": "and3rn3t-history",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-14",
+    "repo": "and3rn3t-pin",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-14",
+    "repo": "and3rn3t-preview",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-14",
+    "repo": "and3rn3t-vitals",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 75,
+    "health": 91,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-14",
+    "repo": "apple-music-dj",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 100,
+    "health": 100,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-14",
+    "repo": "apple-photos-cleaner",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-14",
+    "repo": "apple-shortcuts-doctor",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 95,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-14",
+    "repo": "birds",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 73,
+    "health": 90,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-14",
+    "repo": "dbt",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-14",
+    "repo": "eslint-config",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 80,
+    "health": 92,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-14",
+    "repo": "fastlane",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-14",
+    "repo": "guess",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 88,
+    "health": 86,
+    "failing_workflows": 5,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-14",
+    "repo": "health",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 75,
+    "health": 87,
+    "failing_workflows": 2,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-14",
+    "repo": "homehub",
+    "tier": "active",
+    "consistency": 100,
+    "presentation": 88,
+    "health": 96,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-14",
+    "repo": "jonah",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 63,
+    "health": 87,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-14",
+    "repo": "minecraft",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 93,
+    "health": 97,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-14",
+    "repo": "net-traffic",
+    "tier": "active",
+    "consistency": 97,
+    "presentation": 69,
+    "health": 73,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-14",
+    "repo": "Printer",
+    "tier": "dormant",
+    "consistency": 93,
+    "presentation": null,
+    "health": 93,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-14",
+    "repo": "r-data",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 96,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-14",
+    "repo": "remote",
+    "tier": "dormant",
+    "consistency": 96,
+    "presentation": null,
+    "health": 96,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-14",
+    "repo": "silas",
+    "tier": "dormant",
+    "consistency": 94,
+    "presentation": null,
+    "health": 97,
+    "failing_workflows": 1,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-14",
+    "repo": "swim-tracker",
+    "tier": "active",
+    "consistency": 35,
+    "presentation": 56,
+    "health": 63,
+    "failing_workflows": 0,
+    "open_prs_human": 0
+  },
+  {
+    "date": "2026-12-14",
+    "repo": "test-project",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 69,
+    "health": 88,
+    "failing_workflows": 0,
+    "open_prs_human": 1
+  },
+  {
+    "date": "2026-12-14",
+    "repo": "weather-app",
+    "tier": "active",
+    "consistency": 96,
+    "presentation": 67,
+    "health": 88,
+    "failing_workflows": 0,
+    "open_prs_human": 0
   }
 ]
