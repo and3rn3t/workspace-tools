@@ -2,7 +2,7 @@ import { test, after } from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { MANIFEST, PYTPL, TPL, evaluate, detectTypes, typeLabel, ignoredFor, sameContent } from '../lib/manifest.mjs';
+import { MANIFEST, PYTPL, TPL, evaluate, detectTypes, typeLabel, ignoredFor, sameContent, isLinkedWorktree } from '../lib/manifest.mjs';
 import { fixtureRepo, cleanupFixtures } from './fixtures/repo.mjs';
 
 after(cleanupFixtures);
@@ -77,4 +77,10 @@ test('sameContent treats a Renovate SHA pin as its @v1 tag', () => {
   assert.ok(sameContent(`uses: and3rn3t/.github/.github/workflows/x.yml@${sha} # v1\n`, tagged));
   assert.ok(!sameContent(`uses: and3rn3t/.github/.github/workflows/x.yml@${sha} # v2\n`, tagged));
   assert.ok(!sameContent(tagged + 'extra\n', tagged));
+});
+
+test('isLinkedWorktree: a .git file marks a linked worktree, a .git folder does not', () => {
+  assert.equal(isLinkedWorktree(fixtureRepo({ '.git': 'gitdir: /elsewhere/.git/worktrees/x\n' }).path), true);
+  assert.equal(isLinkedWorktree(fixtureRepo({ '.git/HEAD': 'ref: refs/heads/main\n' }).path), false);
+  assert.equal(isLinkedWorktree(fixtureRepo({ 'package.json': '{}' }).path), false);
 });

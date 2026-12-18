@@ -14,6 +14,7 @@
 import { readdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { isLinkedWorktree } from './lib/manifest.mjs';
 import { spawnSync } from 'node:child_process';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -53,7 +54,7 @@ async function gh(path) {
 
 function listRepos() {
   return readdirSync(ROOT, { withFileTypes: true })
-    .filter(e => e.isDirectory() && !SKIP.has(e.name) && !e.name.startsWith('.'))
+    .filter(e => e.isDirectory() && !SKIP.has(e.name) && !e.name.startsWith('.') && !isLinkedWorktree(join(ROOT, e.name)))
     .map(e => e.name)
     .filter(name => !onlyRepo || name === onlyRepo)
     .sort();

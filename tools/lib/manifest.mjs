@@ -2,7 +2,7 @@
 // Used by sync-configs.mjs (sync / drift / snapshot) and dashboard.mjs, so the
 // scorecard and the drift report always measure exactly the same files.
 
-import { readFileSync, existsSync, readdirSync } from 'node:fs';
+import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -131,8 +131,17 @@ export function ignoredFor(repoPath) {
   return new Set(readFileSync(f, 'utf8').split('\n').map(s => s.trim()).filter(s => s && !s.startsWith('#')));
 }
 
+// A linked worktree (`git worktree add ../repo-feature`) has a .git *file* that
+// points back at its main checkout. It is a scratch copy of a repo that is
+// already listed, so the cross-repo tools skip it rather than count, lint and
+// sync the same repo once per worktree.
+export function isLinkedWorktree(dir) {
+  try { return statSync(join(dir, '.git')).isFile(); } catch { return false; }
+}
+
 export const listRepos = (onlyRepo) => readdirSync(ROOT, { withFileTypes: true })
   .filter(e => e.isDirectory() && !SKIP.has(e.name) && !e.name.startsWith('.'))
+  .filter(e => !isLinkedWorktree(join(ROOT, e.name)))
   .map(e => e.name)
   .filter(name => !onlyRepo || name === onlyRepo)
   .sort();
