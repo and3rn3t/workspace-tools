@@ -23,6 +23,7 @@
 import { readdirSync, statSync, rmSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { isLinkedWorktree } from './lib/manifest.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SKIP = new Set(['tools', 'docs', 'node_modules']);
@@ -45,7 +46,7 @@ const LOCK_MAX_AGE_MS = 24 * 60 * 60 * 1000;
 // tag) and `.` (this workspace-tools root repo itself).
 function repos() {
   const siblings = readdirSync(ROOT, { withFileTypes: true })
-    .filter(e => e.isDirectory() && !SKIP.has(e.name) && (!e.name.startsWith('.') || e.name === '.github'))
+    .filter(e => e.isDirectory() && !SKIP.has(e.name) && (!e.name.startsWith('.') || e.name === '.github') && !isLinkedWorktree(join(ROOT, e.name)))
     .map(e => e.name);
   return ['.', ...siblings]
     .filter(name => !onlyRepo || name === onlyRepo)
