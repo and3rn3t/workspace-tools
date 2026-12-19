@@ -368,5 +368,45 @@
     "ci_pass_rate_7d_active": 98,
     "pending_changes": 18,
     "active": 32
+  },
+  {
+    "date": "2026-12-15",
+    "consistency": 97,
+    "active_consistency": 97,
+    "active_presentation": 76,
+    "failing_workflows_active": 9,
+    "ci_pass_rate_7d_active": 97,
+    "pending_changes": 19,
+    "active": 32
+  },
+  {
+    "date": "2026-12-16",
+    "consistency": 97,
+    "active_consistency": 97,
+    "active_presentation": 76,
+    "failing_workflows_active": 8,
+    "ci_pass_rate_7d_active": 97,
+    "pending_changes": 19,
+    "active": 32
+  },
+  {
+    "date": "2026-12-17",
+    "consistency": 97,
+    "active_consistency": 97,
+    "active_presentation": 77,
+    "failing_workflows_active": 10,
+    "ci_pass_rate_7d_active": 98,
+    "pending_changes": 19,
+    "active": 32
+  },
+  {
+    "date": "2026-12-18",
+    "consistency": 97,
+    "active_consistency": 97,
+    "active_presentation": 76,
+    "failing_workflows_active": 10,
+    "ci_pass_rate_7d_active": 98,
+    "pending_changes": 19,
+    "active": 32
   }
 ]
