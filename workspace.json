@@ -81,11 +81,18 @@
       "summary": "Personal portfolio site (worker: `and3rn3t-portfolio`) — pnpm",
       "featured": false,
       "github": {
-        "description": "Config files for my GitHub profile.",
-        "homepage": "https://github.com/and3rn3t",
+        "description": "Portfolio site for andernet.dev: static, agent-readable (MCP, llms.txt), served from Cloudflare. Also my GitHub profile repo.",
+        "homepage": "https://andernet.dev",
         "topics": [
+          "cloudflare-workers",
           "config",
-          "github-config"
+          "github-config",
+          "github-pages",
+          "llms-txt",
+          "mcp",
+          "portfolio",
+          "pwa",
+          "vanilla-js"
         ]
       },
       "protection": "standard"
@@ -139,9 +146,21 @@
       "summary": "Shortcuts Doctor — static inspection of Apple Shortcuts exports (what it does, data exposure, breakage) without running it — TS CLI, npm",
       "featured": false,
       "github": {
-        "description": "",
-        "homepage": "",
-        "topics": []
+        "description": "Static inspector for Apple Shortcuts exports: what a Shortcut does, what data it could expose, and what might break, without running it.",
+        "homepage": "https://www.npmjs.com/package/shortcuts-doctor",
+        "topics": [
+          "agent-skills",
+          "apple-shortcuts",
+          "cli",
+          "ios",
+          "macos",
+          "nodejs",
+          "privacy",
+          "security",
+          "shortcuts",
+          "static-analysis",
+          "typescript"
+        ]
       },
       "protection": "standard"
     },
@@ -286,12 +305,22 @@
       "summary": "\"Andernator\" guessing game — pnpm monorepo (`apps/`)",
       "featured": true,
       "github": {
-        "description": "A guessing game like \"Akinator\", but with more visibility to the user how it works.",
+        "description": "Andernator: an Akinator-style guessing game that shows its Bayesian reasoning. React + Cloudflare Pages/D1, 53K+ characters, Expo mobile app.",
         "homepage": "https://andernator.com",
         "topics": [
+          "akinator",
+          "bayesian",
+          "cloudflare-d1",
+          "cloudflare-pages",
           "cloudflare-workers",
+          "expo",
           "game",
+          "guessing-game",
+          "openai",
+          "pnpm-monorepo",
+          "pwa",
           "react",
+          "react-native",
           "tailwindcss",
           "typescript",
           "vite"
@@ -322,16 +351,21 @@
       "summary": "VitalSense — Apple Health insights, fall risk detection, caregiver dashboards; multiple workers incl. websocket — pnpm",
       "featured": true,
       "github": {
-        "description": "Tinkering with Apple HealthKit and the LiDAR sensors in Apple iPhones.",
+        "description": "VitalSense — Apple Health insights, fall risk detection, emergency alerts, and caregiver dashboards. React + Cloudflare Workers + native iOS (HealthKit).",
         "homepage": "https://health.andernet.dev",
         "topics": [
           "ai",
+          "caregiver",
+          "cloudflare-workers",
+          "fall-detection",
           "gait-analysis",
           "health",
           "healthkit",
           "lidar",
-          "ml",
-          "walking",
+          "react",
+          "swift",
+          "swiftui",
+          "typescript",
           "wellness"
         ]
       },
@@ -342,11 +376,20 @@
       "summary": "Smart home dashboard, React 19, live camera streaming",
       "featured": true,
       "github": {
-        "description": "My attempt to build an inclusive homehub / automation project.",
+        "description": "iOS-inspired smart home dashboard — device control, scenes, automations, live Arlo camera streaming. React 19 PWA on Cloudflare Pages + Workers.",
         "homepage": "https://homehub.andernet.dev",
         "topics": [
+          "arlo",
+          "cloudflare-pages",
           "cloudflare-workers",
+          "dashboard",
+          "home-automation",
+          "iot",
+          "mqtt",
+          "philips-hue",
+          "pwa",
           "react",
+          "react19",
           "smart-home",
           "tailwindcss",
           "typescript",
@@ -655,14 +698,24 @@
       "summary": "Weather app for iOS & Android, fastlane for release",
       "featured": false,
       "github": {
-        "description": "iOS26 Weather App",
+        "description": "Feature-rich SwiftUI weather app for iOS 26 (Liquid Glass) with an Android companion. Open-Meteo forecasts, NWS alerts, RainViewer radar, widgets, SwiftData favorites.",
         "homepage": "",
         "topics": [
           "android",
           "fastlane",
           "ios",
+          "ios26",
+          "jetpack-compose",
+          "kotlin",
+          "liquid-glass",
+          "open-meteo",
           "swift",
+          "swift-charts",
+          "swiftdata",
+          "swiftui",
           "weather",
+          "weather-app",
+          "widgetkit",
           "xcode"
         ]
       },
@@ -685,6 +738,47 @@
           "typescript",
           "vite"
         ]
+      },
+      "protection": "standard"
+    },
+    "rattle": {
+      "group": "meta",
+      "summary": "Rattle — fork of `anthropics/rattle`, a Rust-like, dependently-typed language with a verified x86 backend; adds a demo kit, a playground and the Proof or Bust game",
+      "featured": false,
+      "github": {
+        "description": "Rattle: a Rust-like, dependently-typed language whose contracts and proofs are written in AnTT, compiled by a verified x86 backend. A copy of anthropics/rattle, plus a demo kit, a playground and the Proof or Bust game.",
+        "homepage": "https://rattle.andernet.dev",
+        "topics": [
+          "cloudflare-containers",
+          "cloudflare-workers",
+          "compiler",
+          "dependent-types",
+          "formal-verification",
+          "lean4",
+          "leptos",
+          "programming-language",
+          "proof-assistant",
+          "rust",
+          "type-theory",
+          "verified-compilation",
+          "webassembly",
+          "x86-64"
+        ]
+      },
+      "protection": "standard",
+      "renovate": "disabled",
+      "security": {
+        "updates": false
+      }
+    },
+    "vigil": {
+      "group": "web",
+      "summary": "Vigil — private traffic observation for the andernet.dev zone: scheduled Worker copies Cloudflare request and security logs into D1, classifies clients; behind Cloudflare Access (Stage 1 data layer live, no dashboard yet) — npm",
+      "featured": false,
+      "github": {
+        "description": "Private traffic observation for one Cloudflare zone: observe, research, defend.",
+        "homepage": "",
+        "topics": []
       },
       "protection": "none"
     }
