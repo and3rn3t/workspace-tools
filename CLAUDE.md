@@ -31,6 +31,7 @@ All of Matt's (and3rn3t) development projects. GitHub remotes live under `github
 | `sky` ✓ | Celestial-event discovery platform — location-aware night-sky alerts (GitHub Spark template, early stage) — npm |
 | `swim-tracker` ✓ | Private swim-times dashboard — club and high school times against USA Swimming and Iowa standards and championship cuts; behind Cloudflare Access — npm |
 | `telescope` | JWST Deep Sky Explorer — 3D telescope visualization using NASA APIs (GitHub Spark template) — npm |
+| `vigil` ✓ | Vigil — private traffic observation for the andernet.dev zone: scheduled Worker copies Cloudflare request and security logs into D1, classifies clients; behind Cloudflare Access (Stage 1 data layer live, no dashboard yet) — npm |
 
 ## Python (CLI tools & skills)
 
