@@ -120,7 +120,7 @@ active/dormant Renovate presets) and one entry per repo:
 | `renovate` | `tier` (preset follows activity tier, default), `disabled`, or `dependabot` |
 | `release` | release-train mode: `auto` (detected from workflows, default), `api`, `tag`, `dispatch`, `self`, `off` |
 | `security` | `{ "alerts": bool, "updates": bool }` — Dependabot alerts and Dependabot security updates; both default to `true` (`defaults.security`) |
-| `archived` | whether the GitHub repo should be archived |
+| `archived` | whether the GitHub repo should be archived; archived repos don't need a local folder |
 
 Workflow: edit `workspace.json` → `make plan` (refreshes GitHub data, lists every
 difference) → `make apply` (asks per category; `--yes=github,index` for scripted

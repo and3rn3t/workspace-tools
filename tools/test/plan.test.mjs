@@ -1,6 +1,7 @@
 import { test, after } from 'node:test';
 import assert from 'node:assert/strict';
 import { desiredTopics, renderIndex, FEATURED_TOPIC } from '../lib/plan.mjs';
+import { validateWorkspace } from '../lib/workspace.mjs';
 import { fixtureRepo, cleanupFixtures } from './fixtures/repo.mjs';
 
 after(cleanupFixtures);
@@ -29,4 +30,12 @@ test('renderIndex: every group in order, rows by group, ✓ for CLAUDE.md, archi
     '## Game dev\n\n| Repo | What it is |\n|---|---|\n\n',
     '## Templates, experiments & misc\n\n| Repo | What it is |\n|---|---|\n\n',
   ].join('\n') + '\n');
+});
+
+test('validateWorkspace: a missing local folder is a problem only for repos that are not archived', () => {
+  const ws = { repos: {
+    '__no_such_repo_live__': { group: 'web', summary: 'Should be cloned' },
+    '__no_such_repo_old__': { group: 'web', summary: 'Retired', archived: true },
+  } };
+  assert.deepEqual(validateWorkspace(ws).filter(p => p.includes('no local folder')), ['__no_such_repo_live__: declared but no local folder']);
 });
